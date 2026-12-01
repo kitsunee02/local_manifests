@@ -12,13 +12,13 @@
 	
 	<project path="hardware/mediatek" name="Jayedkhan800/android_hardware_mediatek" remote="gh" revision="17.0" />
 
-	<project path="device/xiaomi/blossom-kernel" name="crdroidandroid/android_kernel_xiaomi_blossom" remote="gh" revision="17.0" >
+	<project path="device/xiaomi/blossom-kernel" name="android_kernel_xiaomi_blossom" remote="gh" revision="stock" >
 		<linkfile src="headers" dest="kernel/xiaomi/blossom" />
 	</project>  
 
 	<project name="Jayedkhan800/vendor_xiaomi_miuicamera" path="vendor/xiaomi/miuicamera" remote="gh" revision="main" />
 	
-	<project name="HaiKito18/ViaBrowser" path="packages/apps/ViaBrowser" remote="gh" revision="stock" /> 
+	<project name="HaiKito18/ViaBrowser" path="packages/apps/ViaBrowser" remote="gh" revision="main" /> 
 
 	<project name="Jayedkhan800/hardware_dolby" path="hardware/dolby" remote="gh" revision="16" />
 
