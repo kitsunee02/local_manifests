@@ -18,7 +18,7 @@
 
 	<project name="Jayedkhan800/vendor_xiaomi_miuicamera" path="vendor/xiaomi/miuicamera" remote="gh" revision="main" />
 	
-	<project name="HaiKito18/ViaBrowser" path="packages/apps/ViaBrowser" remote="gh" revision="main" /> 
+	<project name="HaiKito18/ViaBrowser" path="packages/apps/ViaBrowser" remote="gh" revision="stock" /> 
 
 	<project name="Jayedkhan800/hardware_dolby" path="hardware/dolby" remote="gh" revision="16" />
 
