@@ -5,28 +5,26 @@
 	<remote name="Fiyuu" fetch="https://github.com/kitsunee02" /> 
 	<remote name="gh" fetch="https://github.com" />
   	<remote name="cg" fetch="https://codeberg.org" />
+  	<remote name="gitlab1" fetch="https://gitlab.com" />
 
 	<!-- device tree -->
-	<project name="android_device_xiaomi_blossom" path="device/xiaomi/blossom" remote="Fiyuu" revision="17.0" />
-
-	<!-- vendor tree -->
-	<project name="vendor_xiaomi_blossom_cnb" path="vendor/xiaomi/blossom" remote="Fiyuu" revision="17.0" /> 
+	<project name="android_device_xiaomi_blossom" path="device/xiaomi/blossom" remote="Fiyuu" revision="16.0" />
 
 	<!-- sepolicy -->
-	<project name="android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="Fiyuu" revision="17.0" />
+	<project name="android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="Fiyuu" revision="sixteen" />
 
 	<!-- prebuilt kernel -->
 	<project name="android_kernel_xiaomi_blossom" path="device/xiaomi/blossom-kernel" remote="Fiyuu" revision="nadeko" >
 		<linkfile src="headers" dest="kernel/xiaomi/blossom" />
 	</project>  
 
-	<!-- hardware support -->
-	<project name="android_hardware_mediatek_cnb" path="hardware/mediatek" remote="Fiyuu" revision="17.0" />
+	<!-- vendor tree -->
+	<project name="crdroidandroid/proprietary_vendor_xiaomi_blossom" path="vendor/xiaomi/blossom" remote="gh" revision="16.0" /> 
 
+	<!-- hardware support -->
+  	<project path="hardware/mediatek" name="haikito18/android_hardware_mediatek" remote="gitlab1" revision="lineage-23" />
+		
 	<!-- MIUI camera -->
 	<project name="Jayedkhan800/vendor_xiaomi_miuicamera" path="vendor/xiaomi/miuicamera" remote="gh" revision="main" />
-
-	<!-- Dolby Atmos -->
-	<project name="HaiKito18/Dolby-blossom" path="hardware/dolby" remote="cg" revision="sony-1.5" />
 
 </manifest>
