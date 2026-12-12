@@ -12,16 +12,16 @@
 	<!-- vendor tree -->
 	<project name="vendor_xiaomi_blossom_cnb" path="vendor/xiaomi/blossom" remote="Fiyuu" revision="17.0" /> 
 
+	<!-- sepolicy -->
+	<project name="android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="Fiyuu" revision="17.0" />
+
 	<!-- prebuilt kernel -->
-	<project name="android_kernel_xiaomi_blossom" path="device/xiaomi/blossom-kernel" remote="gh" revision="nadeko" >
+	<project name="android_kernel_xiaomi_blossom" path="device/xiaomi/blossom-kernel" remote="Fiyuu" revision="nadeko" >
 		<linkfile src="headers" dest="kernel/xiaomi/blossom" />
 	</project>  
 
-	<!-- sepolicy -->
-	<project name="Jayedkhan800/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="17.0" />
-
 	<!-- hardware support -->
-	<project name="Jayedkhan800/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="17.0" />
+	<project name="android_hardware_mediatek_cnb" path="hardware/mediatek" remote="Fiyuu" revision="17.0" />
 
 	<!-- MIUI camera -->
 	<project name="Jayedkhan800/vendor_xiaomi_miuicamera" path="vendor/xiaomi/miuicamera" remote="gh" revision="main" />
