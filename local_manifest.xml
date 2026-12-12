@@ -22,9 +22,12 @@
 	<project name="crdroidandroid/proprietary_vendor_xiaomi_blossom" path="vendor/xiaomi/blossom" remote="gh" revision="16.0" /> 
 
 	<!-- hardware support -->
-  	<project path="hardware/mediatek" name="haikito18/android_hardware_mediatek" remote="gitlab1" revision="lineage-23" />
+  	<project path="hardware/mediatek" name="haikito18/android_hardware_mediatek" remote="gitlab1" revision="lineage-23.2" />
 		
 	<!-- MIUI camera -->
 	<project name="Jayedkhan800/vendor_xiaomi_miuicamera" path="vendor/xiaomi/miuicamera" remote="gh" revision="main" />
 
+	<!-- Dolby -->
+    <project name="HaiKito18/Dolby-blossom" path="hardware/dolby" remote="cg" revision="sony-1.5" />
+	
 </manifest>
